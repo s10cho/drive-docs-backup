@@ -1,0 +1,11 @@
+:root{--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--bg:#fff;--accent:#0969da}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:19px;margin:36px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 24px}
+a{color:var(--accent)}
+ul{padding-left:22px}
+.en{color:var(--muted);font-size:15px}
+footer{margin-top:48px;color:var(--muted);font-size:14px}
